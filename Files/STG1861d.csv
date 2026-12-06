@@ -1,0 +1,7 @@
+"Reference","Value","Datasheet","Footprint","Qty","DNP"
+"C1,C2,C3,C4","100nF","","Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm","4",""
+"D5,D6","1N914","http://www.vishay.com/docs/85622/1n914.pdf","Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal","2",""
+"U1,U2","ATF22C10","","Package_DIP:DIP-24_W7.62mm","2",""
+"U3","74HC165","https://assets.nexperia.com/documents/data-sheet/74HC_HCT165.pdf","Package_DIP:DIP-16_W7.62mm","1",""
+"U4","4040","http://www.intersil.com/content/dam/Intersil/documents/cd40/cd4020bms-24bms-40bms.pdf","Package_DIP:DIP-16_W7.62mm","1",""
+"U5","CDP1861","","Package_DIP:DIP-24_W15.24mm_Socket","1",""
